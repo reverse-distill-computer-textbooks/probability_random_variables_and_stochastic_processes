@@ -1,0 +1,97 @@
+[
+  {
+    "file": "README.md",
+    "part": "Overview",
+    "title": "Probability, Random Variables, and Stochastic Processes"
+  },
+  {
+    "file": "ch01.md",
+    "part": "Probability and random variables",
+    "title": "1. What probability means"
+  },
+  {
+    "file": "ch02.md",
+    "part": "Probability and random variables",
+    "title": "2. Building a probability space"
+  },
+  {
+    "file": "ch03.md",
+    "part": "Probability and random variables",
+    "title": "3. Repeating an experiment"
+  },
+  {
+    "file": "ch04.md",
+    "part": "Probability and random variables",
+    "title": "4. Representing a random quantity"
+  },
+  {
+    "file": "ch05.md",
+    "part": "Probability and random variables",
+    "title": "5. Transforming one random quantity"
+  },
+  {
+    "file": "ch06.md",
+    "part": "Probability and random variables",
+    "title": "6. Two random quantities"
+  },
+  {
+    "file": "ch07.md",
+    "part": "Probability and random variables",
+    "title": "7. Sequences of random quantities"
+  },
+  {
+    "file": "ch08.md",
+    "part": "Probability and random variables",
+    "title": "8. Statistics from observations"
+  },
+  {
+    "file": "ch09.md",
+    "part": "Stochastic processes",
+    "title": "9. Process models and their basic tools"
+  },
+  {
+    "file": "ch10.md",
+    "part": "Stochastic processes",
+    "title": "10. Walks and other process applications"
+  },
+  {
+    "file": "ch11.md",
+    "part": "Stochastic processes",
+    "title": "11. Representing random signals by spectral components"
+  },
+  {
+    "file": "ch12.md",
+    "part": "Stochastic processes",
+    "title": "12. Estimating spectra from observations"
+  },
+  {
+    "file": "ch13.md",
+    "part": "Stochastic processes",
+    "title": "13. Estimation by minimizing squared error"
+  },
+  {
+    "file": "ch14.md",
+    "part": "Stochastic processes",
+    "title": "14. Quantifying uncertainty and information"
+  },
+  {
+    "file": "ch15.md",
+    "part": "Stochastic processes",
+    "title": "15. Markov chains over discrete steps"
+  },
+  {
+    "file": "ch16.md",
+    "part": "Stochastic processes",
+    "title": "16. Markov dynamics and queues in continuous time"
+  },
+  {
+    "file": "examples.md",
+    "part": "Companions",
+    "title": "Runnable examples"
+  },
+  {
+    "file": "REFERENCES.md",
+    "part": "Companions",
+    "title": "Edition and sources"
+  }
+]
